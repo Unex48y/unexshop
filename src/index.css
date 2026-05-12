@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #000000;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-neutral-50 text-neutral-900 selection:bg-black selection:text-white;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply uppercase tracking-tighter font-black;
+  }
+}
+
+/* Brutalist Button Utility */
+.btn-brutal {
+  @apply bg-black text-white px-8 py-4 font-black uppercase tracking-tighter transition-all hover:bg-neutral-800 active:translate-x-1 active:translate-y-1;
+}
+
+.card-brutal {
+  @apply bg-white border border-black p-4 transition-all;
+}
